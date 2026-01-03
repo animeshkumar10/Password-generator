@@ -1,0 +1,7 @@
+/* Custom Styles */
+body {
+    font-family: 'Inter', sans-serif;
+}
+input[type="range"] {
+    accent-color: #2563eb;
+}
